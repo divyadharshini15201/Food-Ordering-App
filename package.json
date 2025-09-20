@@ -1,0 +1,37 @@
+{
+  "name": "divya",
+  "version": "1.0.0",
+  "description": "This is React",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divyadharshini15201/Food-Ordering-App.git"
+  },
+  "keywords": [
+    "React"
+  ],
+  "author": "Divya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/divyadharshini15201/Food-Ordering-App/issues"
+  },
+  "homepage": "https://github.com/divyadharshini15201/Food-Ordering-App#readme",
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-react": "^7.27.1",
+    "parcel": "^2.15.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router": "^6.30.1",
+    "react-router-dom": "^6.30.1"
+  }
+}
